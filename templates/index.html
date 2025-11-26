@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Amazon ASIN Scraper</title>
+</head>
+<body>
+    <h1>Amazon ASIN Scraper</h1>
+    <p>Upload an Excel file with a column named <strong>ASIN</strong>.</p>
+
+    <form action="/scrape" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".xlsx,.xls" required>
+        <button type="submit">Upload & Scrape</button>
+    </form>
+</body>
+</html>
