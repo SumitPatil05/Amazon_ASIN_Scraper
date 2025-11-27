@@ -1,8 +1,8 @@
 fastapi
 uvicorn[standard]
-requests
 pandas
 openpyxl
 beautifulsoup4
+requests
 jinja2
 python-multipart
